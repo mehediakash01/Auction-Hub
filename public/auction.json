@@ -7,7 +7,7 @@
         "currentBidPrice": 1500,
         "timeLeft": "2 days left",
         "bidsCount": 8,
-        "image": "https://example.com/images/leica_m3_camera.jpg"
+        "image": "https://i.ibb.co.com/dwxf7hGV/Bid1-min.png"
       },
       {
         "id": 2,
@@ -16,7 +16,7 @@
         "currentBidPrice": 3200,
         "timeLeft": "1 day left",
         "bidsCount": 15,
-        "image": "https://example.com/images/gibson_sg_1965.jpg"
+        "image": "https://i.ibb.co.com/tPX9HcXh/Bid2-min.png"
       },
       {
         "id": 3,
@@ -25,7 +25,7 @@
         "currentBidPrice": 4500,
         "timeLeft": "5 hours left",
         "bidsCount": 10,
-        "image": "https://example.com/images/apple_macintosh_128k.jpg"
+        "image": "https://i.ibb.co.com/dszHFKL0/Bid3-min.png"
       },
       {
         "id": 4,
@@ -34,7 +34,7 @@
         "currentBidPrice": 8500,
         "timeLeft": "3 days left",
         "bidsCount": 25,
-        "image": "https://example.com/images/rolex_submariner_16610.jpg"
+        "image": "https://i.ibb.co.com/fGyM0p3w/Bid4-min.png"
       },
       {
         "id": 5,
@@ -43,7 +43,8 @@
         "currentBidPrice": 5000,
         "timeLeft": "12 hours left",
         "bidsCount": 18,
-        "image": "https://example.com/images/great_gatsby_first_edition.jpg"
+        "image": "https://i.ibb.co.com/QjcBFhCc/Bid6-min.png"
+        
       },
       {
         "id": 6,
@@ -52,7 +53,7 @@
         "currentBidPrice": 2200,
         "timeLeft": "4 days left",
         "bidsCount": 12,
-        "image": "https://example.com/images/eames_lounge_chair.jpg"
+        "image": "https://i.ibb.co.com/qLLkTbNf/Bid5-min.png"
       },
       {
         "id": 7,
@@ -61,7 +62,7 @@
         "currentBidPrice": 8000,
         "timeLeft": "1 day left",
         "bidsCount": 30,
-        "image": "https://example.com/images/banksy_screen_print.jpg"
+        "image": "https://i.ibb.co.com/zVj27MHS/Bid7-min.png"
       }
     ]
   }
