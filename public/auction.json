@@ -1,0 +1,68 @@
+{
+    "items": [
+      {
+        "id": 1,
+        "title": "Vintage Leica M3 Camera",
+        "description": "A vintage 1950s Leica M3 camera, known for its exceptional build quality and precision. Includes the original leather case.",
+        "currentBidPrice": 1500,
+        "timeLeft": "2 days left",
+        "bidsCount": 8,
+        "image": "https://example.com/images/leica_m3_camera.jpg"
+      },
+      {
+        "id": 2,
+        "title": "1965 Gibson SG Standard Electric Guitar",
+        "description": "A 1965 Gibson SG Standard, featuring a rich cherry finish and original humbuckers. A true collector's piece.",
+        "currentBidPrice": 3200,
+        "timeLeft": "1 day left",
+        "bidsCount": 15,
+        "image": "https://example.com/images/gibson_sg_1965.jpg"
+      },
+      {
+        "id": 3,
+        "title": "Original Apple Macintosh 128K (1984)",
+        "description": "The first Apple Macintosh 128K from 1984, fully functional and includes the original packaging and documentation.",
+        "currentBidPrice": 4500,
+        "timeLeft": "5 hours left",
+        "bidsCount": 10,
+        "image": "https://example.com/images/apple_macintosh_128k.jpg"
+      },
+      {
+        "id": 4,
+        "title": "Rolex Submariner 16610",
+        "description": "A classic Rolex Submariner 16610 from the 1990s, stainless steel with black dial and bezel, one of the most iconic luxury dive watches.",
+        "currentBidPrice": 8500,
+        "timeLeft": "3 days left",
+        "bidsCount": 25,
+        "image": "https://example.com/images/rolex_submariner_16610.jpg"
+      },
+      {
+        "id": 5,
+        "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+        "description": "A rare first edition of 'The Great Gatsby' by F. Scott Fitzgerald, published in 1925. In excellent condition for its age.",
+        "currentBidPrice": 5000,
+        "timeLeft": "12 hours left",
+        "bidsCount": 18,
+        "image": "https://example.com/images/great_gatsby_first_edition.jpg"
+      },
+      {
+        "id": 6,
+        "title": "Mid-Century Modern Eames Lounge Chair",
+        "description": "A beautiful mid-century modern Eames Lounge Chair with Ottoman. Made of high-quality walnut and leather, a timeless design.",
+        "currentBidPrice": 2200,
+        "timeLeft": "4 days left",
+        "bidsCount": 12,
+        "image": "https://example.com/images/eames_lounge_chair.jpg"
+      },
+      {
+        "id": 7,
+        "title": "Banksy Original Screen Print",
+        "description": "An original screen print by the famous street artist Banksy. A limited edition print, signed and authenticated.",
+        "currentBidPrice": 8000,
+        "timeLeft": "1 day left",
+        "bidsCount": 30,
+        "image": "https://example.com/images/banksy_screen_print.jpg"
+      }
+    ]
+  }
+  
