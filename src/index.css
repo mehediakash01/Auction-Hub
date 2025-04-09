@@ -1,0 +1,9 @@
+.hero-content {
+    display: flex;
+    align-items: flex-start; 
+    justify-content: flex-start; 
+    max-width: 80rem;  
+    padding: 4rem; 
+    gap: calc(0.25rem * 4); 
+  
+  }
