@@ -2,7 +2,7 @@
 import { FaRegHeart } from "react-icons/fa6";
 import { FcLike } from "react-icons/fc";
 
-const Auction = ({ Auction,handleBid,clickedBtn}) => {
+const Auction = ({ Auction,handleBid,isButtonClicked}) => {
    
   return (
     <tr>
@@ -27,9 +27,12 @@ const Auction = ({ Auction,handleBid,clickedBtn}) => {
       <td>{Auction.timeLeft}</td>
     
       <th>
-        <button  onClick={()=>handleBid({Auction})}  >
+        <button className="cursor-not-allowed"  onClick={()=>handleBid({Auction})} 
+          disabled={isButtonClicked}
+       >
+
             {
-                clickedBtn?<FcLike size={40} />: <FaRegHeart size={40} /> 
+               isButtonClicked ?<FcLike size={40} /> : <FaRegHeart size={40} /> 
             }
             </button>
            
