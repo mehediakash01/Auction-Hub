@@ -1,7 +1,9 @@
-import React from 'react';
-import { CiHeart } from "react-icons/ci";
 
-const Auction = ({ Auction }) => {
+import { FaRegHeart } from "react-icons/fa6";
+import { FcLike } from "react-icons/fc";
+
+const Auction = ({ Auction,handleBid,clickedBtn}) => {
+   
   return (
     <tr>
       <td>
@@ -25,7 +27,12 @@ const Auction = ({ Auction }) => {
       <td>{Auction.timeLeft}</td>
     
       <th>
-        <button><CiHeart size={40} /></button>
+        <button  onClick={()=>handleBid({Auction})}  >
+            {
+                clickedBtn?<FcLike size={40} />: <FaRegHeart size={40} /> 
+            }
+            </button>
+           
       </th>
     </tr>
   );

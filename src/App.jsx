@@ -8,6 +8,7 @@ import Footer from './components/Footer/Footer'
 
 
 function App() {
+  
   const [Auction,setAuction]=useState([])
   useEffect(()=>{
 fetch('auction.json')
