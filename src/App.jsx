@@ -22,11 +22,13 @@ fetch('auction.json')
     <>
       <Navbar></Navbar>
       <Banner></Banner>
-      <div className=' bg-blue-100 p-8 rounded-md py-32'>
+      <div className=' bg-blue-100 p-8 rounded-md py-24'>
         <div className='w-11/12 mx-auto'>
-          <h1 className='text-[#0E2954] text-2xl'>Active Auction</h1>
-          <p className='mb-5'>Discover and bid on extraordinary items</p>
-          
+          <div className='ml-8'>
+            <h1 className='text-[#0E2954] text-2xl'>Active Auction</h1>
+            <p className='mb-5'>Discover and bid on extraordinary items</p>
+            
+          </div>
             
                  <Auctions Auctions={Auction}></Auctions>
           

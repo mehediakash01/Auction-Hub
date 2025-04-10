@@ -93,7 +93,7 @@ const Auctions = ({ Auctions }) => {
 
 
 
-            <div className="w-[70%] bg-white rounded-md p-4 text-[#0E2954]">
+            <div className="w-[70%] bg-white rounded-md p-4 text-[#0E2954] h-fit">
                 <table className="table w-full">
                     <thead>
                         <tr>
@@ -136,9 +136,12 @@ const Auctions = ({ Auctions }) => {
                         <div key={product.id} className="card bg-base-100 shadow-sm">
                             <div className="card-body">
                             <div>
-                                
-                                        <h1 className='flex gap-2 justify-between'> <img className='w-20 ' src={product.image} alt="" /> {product.title}  
-                                        <button onClick={()=>handleRemoveFav(product.id)} className="btn btn-square btn-sm">
+                                <div className='flex gap-2 justify-between'>  
+                                <img className='w-14 h-14' src={product.image} alt="" />
+                                <h1 className=''> 
+                                         {product.title}  
+                                      </h1>
+                                      <button onClick={()=>handleRemoveFav(product.id)} className="btn btn-square btn-sm">
                                         <svg
                                             xmlns="http://www.w3.org/2000/svg"
                                             className="h-6 w-6"
@@ -151,9 +154,14 @@ const Auctions = ({ Auctions }) => {
                                                 strokeWidth="2"
                                                 d="M6 18L18 6M6 6l12 12" />
                                         </svg>
-                                    </button></h1>
-                                        <span className=''> ${product.currentBidPrice} Bids: {product.bidsCount}</span>
-                                        
+                                    </button>
+                                </div>
+                                
+                                       
+                                    <span className="flex gap-2 items-center justify-center">
+  <span>${product.currentBidPrice}</span>
+  <span>Bids: {product.bidsCount}</span>
+</span>
                             </div>
                                
                             </div>
