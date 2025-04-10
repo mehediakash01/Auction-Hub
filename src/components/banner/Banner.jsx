@@ -5,21 +5,24 @@ const Banner = () => {
     return (
         <div>
             <div
-  className="hero"
+            className=' py-32'
+ 
   style={{
-    backgroundImage: "url(https://i.ibb.co.com/TB72Kqwz/Banner-min.jpg)",
+
+    backgroundImage: `linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)),url(https://i.ibb.co.com/tpRmcjXT/image.png)`,
+    backgroundSize: 'cover',
+    backgroundPosition: 'center',
+    backgroundRepeat: 'no-repeat',
+
+    
+
   }}>
-  <div className=""></div>
-  <div className="hero-content text-neutral-content ">
-    <div className="max-w-md">
-      <h1 className="mb-5 text-5xl font-bold">Hello there</h1>
-      <p className="mb-5">
-        Provident cupiditate voluptatem et in. Quaerat fugiat ut assumenda excepturi exercitationem
-        quasi. In deleniti eaque aut repudiandae et a id nisi.
-      </p>
-      <button className="btn btn-primary">Get Started</button>
-    </div>
-  </div>
+  
+ <div className='px-20 space-y-2'>
+  <h1 className='font-semibold text-5xl text-white'>Bid on Unique Items from <br /> Around the World</h1>
+  <p className='text-2xl font-light text-white'>Discover rare collectibles, luxury goods, and vintage <br /> treasures in our curated auctions</p>
+  <button className='btn rounded-full border-none'> Explore Auction</button>
+ </div>
 </div>
             
         </div>
