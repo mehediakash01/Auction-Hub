@@ -1,14 +1,17 @@
 import { useState } from 'react';
 import Auction from './Auction';
 import { FaRegHeart } from "react-icons/fa6";
+import {  Bounce } from 'react-toastify';
+import { ToastContainer } from 'react-toastify';
 
 const Auctions = ({ Auctions }) => {
     const [favorite, setFavorite] = useState([]);
     const [clickedBtn, setClickedBtn] = useState([]);
     const [bids, setBids] = useState(0);
-    
+
   
-    const handleBid = ({ Auction }) => {
+  
+    const handleBid = ({ Auction,toast }) => {
         const newFav = [...favorite, Auction];
         setFavorite(newFav);
         setClickedBtn(prev => [...prev, Auction.id]); 
@@ -17,13 +20,50 @@ const Auctions = ({ Auctions }) => {
         return prev+current.currentBidPrice;
      } ,0)
  setBids(sum)
+
+
+ toast.success('🦄 Wow so easy!', {
+    position: "top-right",
+    autoClose: 5000,
+    hideProgressBar: false,
+    closeOnClick: false,
+    pauseOnHover: true,
+    draggable: true,
+    progress: undefined,
+    theme: "light",
+    transition: Bounce,
+    });
        
     };
 
     
 
     return (
+
+   
+
+
         <div className="flex gap-4">
+<div>
+    
+    <ToastContainer
+            position="top-right"
+            autoClose={5000}
+            hideProgressBar={false}
+            newestOnTop={false}
+            closeOnClick={false}
+            rtl={false}
+            pauseOnFocusLoss
+            draggable
+            pauseOnHover
+            theme="light"
+            transition={Bounce}
+            />
+    
+</div>
+
+
+
             <div className="w-[70%] bg-white rounded-md p-4 text-[#0E2954]">
                 <table className="table w-full">
                     <thead>
@@ -43,6 +83,7 @@ const Auctions = ({ Auctions }) => {
                                 Auction={item} 
                                 handleBid={handleBid} 
                                 isButtonClicked={clickedBtn.includes(item.id)} 
+                               
                             />
                         ))}
                     </tbody>

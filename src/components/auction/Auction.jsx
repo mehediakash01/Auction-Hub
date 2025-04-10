@@ -1,6 +1,7 @@
 
 import { FaRegHeart } from "react-icons/fa6";
 import { FcLike } from "react-icons/fc";
+import { ToastContainer, toast } from 'react-toastify';
 
 const Auction = ({ Auction,handleBid,isButtonClicked}) => {
    
@@ -27,14 +28,16 @@ const Auction = ({ Auction,handleBid,isButtonClicked}) => {
       <td>{Auction.timeLeft}</td>
     
       <th>
-        <button   onClick={()=>handleBid({Auction})} 
+        <button  onClick={()=>handleBid({Auction,toast})} 
           disabled={isButtonClicked}
+          
           className={` ${isButtonClicked ? 'cursor-not-allowed ' : ''}`}
        >
 
             {
                isButtonClicked ?<FcLike size={40} /> : <FaRegHeart size={40} /> 
             }
+      
             </button>
            
       </th>
