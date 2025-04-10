@@ -27,8 +27,9 @@ const Auction = ({ Auction,handleBid,isButtonClicked}) => {
       <td>{Auction.timeLeft}</td>
     
       <th>
-        <button className="cursor-not-allowed"  onClick={()=>handleBid({Auction})} 
+        <button   onClick={()=>handleBid({Auction})} 
           disabled={isButtonClicked}
+          className={` ${isButtonClicked ? 'cursor-not-allowed ' : ''}`}
        >
 
             {

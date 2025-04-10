@@ -5,13 +5,22 @@ import { FaRegHeart } from "react-icons/fa6";
 const Auctions = ({ Auctions }) => {
     const [favorite, setFavorite] = useState([]);
     const [clickedBtn, setClickedBtn] = useState([]);
+    const [bids, setBids] = useState(0);
+    
   
     const handleBid = ({ Auction }) => {
-        setFavorite([...favorite, Auction]);
+        const newFav = [...favorite, Auction];
+        setFavorite(newFav);
         setClickedBtn(prev => [...prev, Auction.id]); 
+      
+     const sum = newFav.reduce((prev,current)=>{
+        return prev+current.currentBidPrice;
+     } ,0)
+ setBids(sum)
+       
     };
 
-    console.log(favorite);
+    
 
     return (
         <div className="flex gap-4">
@@ -56,8 +65,10 @@ const Auctions = ({ Auctions }) => {
                     favorite.map((product) => (
                         <div key={product.id} className="card bg-base-100 shadow-sm">
                             <div className="card-body">
-                                <div className="card-actions justify-end">
-                                    <button className="btn btn-square btn-sm">
+                            <div>
+                                
+                                        <h1 className='flex gap-2 justify-between'> <img className='w-20 ' src={product.image} alt="" /> {product.title}  
+                                        <button className="btn btn-square btn-sm">
                                         <svg
                                             xmlns="http://www.w3.org/2000/svg"
                                             className="h-6 w-6"
@@ -70,17 +81,19 @@ const Auctions = ({ Auctions }) => {
                                                 strokeWidth="2"
                                                 d="M6 18L18 6M6 6l12 12" />
                                         </svg>
-                                    </button>
-                                    <h1>{product.img}</h1>
-                                </div>
+                                    </button></h1>
+                                        <span className=''> ${product.currentBidPrice} Bids: {product.bidsCount}</span>
+                                        
+                            </div>
+                               
                             </div>
                         </div>
                     ))
                 )}
 
                 <span className="flex justify-between text-2xl">
-                    <h1>Total bids Amount: </h1>
-                    <p>$000</p>
+                    <h1>Total bids Amount:</h1>
+                    <p>$ {bids}</p>
                 </span>
             </div>
         </div>
