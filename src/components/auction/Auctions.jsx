@@ -2,7 +2,7 @@ import { useState } from 'react';
 import Auction from './Auction';
 import { FaRegHeart } from "react-icons/fa6";
 import {  Bounce } from 'react-toastify';
-import { ToastContainer } from 'react-toastify';
+import { toast,ToastContainer } from 'react-toastify';
 
 const Auctions = ({ Auctions }) => {
     const [favorite, setFavorite] = useState([]);
@@ -22,9 +22,9 @@ const Auctions = ({ Auctions }) => {
  setBids(sum)
 
 
- toast.success('🦄 Wow so easy!', {
+ toast.success('you have added a  favorite item', {
     position: "top-right",
-    autoClose: 5000,
+    autoClose: 3000,
     hideProgressBar: false,
     closeOnClick: false,
     pauseOnHover: true,
@@ -33,8 +33,27 @@ const Auctions = ({ Auctions }) => {
     theme: "light",
     transition: Bounce,
     });
+  
        
     };
+    const handleRemoveFav=(id)=>{
+        const remainingFavortie = favorite.filter(bid=>bid.id!==id);
+     
+    setFavorite(remainingFavortie)
+
+    toast.error('you have remove an item from favorite', {
+        position: "top-right",
+        autoClose: 3000,
+        hideProgressBar: false,
+        closeOnClick: false,
+        pauseOnHover: true,
+        draggable: true,
+        progress: undefined,
+        theme: "light",
+        transition: Bounce,
+        });
+
+    }
 
     
 
@@ -48,7 +67,7 @@ const Auctions = ({ Auctions }) => {
     
     <ToastContainer
             position="top-right"
-            autoClose={5000}
+            autoClose={3000}
             hideProgressBar={false}
             newestOnTop={false}
             closeOnClick={false}
@@ -109,7 +128,7 @@ const Auctions = ({ Auctions }) => {
                             <div>
                                 
                                         <h1 className='flex gap-2 justify-between'> <img className='w-20 ' src={product.image} alt="" /> {product.title}  
-                                        <button className="btn btn-square btn-sm">
+                                        <button onClick={()=>handleRemoveFav(product.id)} className="btn btn-square btn-sm">
                                         <svg
                                             xmlns="http://www.w3.org/2000/svg"
                                             className="h-6 w-6"
