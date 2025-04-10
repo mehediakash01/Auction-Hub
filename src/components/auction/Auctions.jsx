@@ -8,6 +8,7 @@ const Auctions = ({ Auctions }) => {
     const [favorite, setFavorite] = useState([]);
     const [clickedBtn, setClickedBtn] = useState([]);
     const [bids, setBids] = useState(0);
+    const [clickedCross, setClickedCross] = useState(false);
 
   
   
@@ -40,7 +41,8 @@ const Auctions = ({ Auctions }) => {
         const remainingFavortie = favorite.filter(bid=>bid.id!==id);
      
     setFavorite(remainingFavortie)
-
+    setClickedCross(!clickedCross)
+    console.log(clickedCross);
     toast.error('you have remove an item from favorite', {
         position: "top-right",
         autoClose: 3000,
@@ -52,8 +54,16 @@ const Auctions = ({ Auctions }) => {
         theme: "light",
         transition: Bounce,
         });
+        setClickedBtn(prev => prev.filter(btnId => btnId !== id));
+         
+     const sum = remainingFavortie.reduce((prev,current)=>{
+        return prev+current.currentBidPrice;
+     } ,0)
+ setBids(sum)
+
 
     }
+
 
     
 
