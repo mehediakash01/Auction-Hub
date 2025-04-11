@@ -4,9 +4,9 @@ import { ToastContainer, toast } from "react-toastify";
 
 const Auction = ({ Auction, handleBid, isButtonClicked }) => {
   return (
-    <tr>
-      <td>
-        <div className="flex items-center gap-3">
+    <tr className="border-b border-gray-500">
+      <td className=" ">
+        <div className="flex items-center gap-3 ">
           <div className="avatar">
             <div className="mask mask-squircle h-12 w-12">
               <img src={Auction.image} alt="Avatar" />

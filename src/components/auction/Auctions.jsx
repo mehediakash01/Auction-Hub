@@ -76,8 +76,8 @@ const Auctions = ({ Auctions }) => {
       </div>
 
       <div className="w-[70%] bg-white rounded-md p-4 text-[#0E2954] ">
-        <table className="table w-full">
-          <thead>
+        <table className="table w-full  border-2">
+          <thead className="border-2" >
             <tr>
               <th scope="col">Items</th>
               <th scope="col">Current Bid</th>
@@ -87,7 +87,7 @@ const Auctions = ({ Auctions }) => {
             </tr>
           </thead>
 
-          <tbody>
+          <tbody >
             {Auctions.map((item) => (
               <Auction
                 key={item.id}
